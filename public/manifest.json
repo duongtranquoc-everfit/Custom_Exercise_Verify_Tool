@@ -1,0 +1,37 @@
+{
+  "manifest_version": 3,
+  "name": "Custom Exercise Tool",
+  "version": "0.1.0",
+  "description": "Fill YouTube videos and verify exercise data via Gemini for Everfit custom exercises",
+  "permissions": [
+    "identity",
+    "contextMenus",
+    "activeTab",
+    "storage",
+    "unlimitedStorage",
+    "sidePanel",
+    "scripting",
+    "tabs"
+  ],
+  "host_permissions": [
+    "https://sheets.googleapis.com/*",
+    "https://www.googleapis.com/*",
+    "https://*.youtube.com/*",
+    "https://gemini.google.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "action": {
+    "default_title": "Custom Exercise Tool"
+  },
+  "oauth2": {
+    "client_id": "1049683790942-80up6pe77kateg8rk7t4tlic3rq8qrnt.apps.googleusercontent.com",
+    "scopes": ["https://www.googleapis.com/auth/spreadsheets"]
+  },
+  "icons": {}
+}

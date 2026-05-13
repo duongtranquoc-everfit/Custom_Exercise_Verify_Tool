@@ -1,0 +1,15 @@
+schema: spec-driven
+
+context: |
+  Tech stack: Bun, TypeScript, React 18, Mantine v7, Chrome Extension Manifest V3.
+  Domain: Custom Exercise data verification + enrichment for Everfit. Two-tab Side Panel:
+    - Tab 1 (Video Fill): connect Google Sheet, browse YouTube, right-click to capture
+      currently-playing video URL into the active row, auto-advance, batch write back.
+    - Tab 2 (Gemini Verify): automate gemini.google.com Gem (Thinking mode) to verify
+      and enrich exercise rows (Modality, Muscle Group 1-3, Movement Pattern 1-3,
+      Equipments, Category Type, Instructions). Reuses MacroSnap automation pattern.
+  Conventions:
+    - Bun-first (bun build, bun test, Bun.serve).
+    - Functional React + Mantine. State via Zustand or React context.
+    - Persistence via chrome.storage.local. No remote DB.
+    - All UI strings English. Code comments minimal.
